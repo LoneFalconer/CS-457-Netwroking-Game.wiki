@@ -15,5 +15,5 @@
 
 ### 1.2 Core Game Rules & Win/Draw Conditions
 - **Turn Mechanics:** Player 1 marks a square, then player 2 marks a square, and so on till someone wins or there is a tie.
-- **Victory Condition:** A play gets 3 marks in a row.
+- **Victory Condition:** A play gets 3 marks in a row (horizontal, vertical, or diagonal)
 - **Draw/Tie Condition:** when all squares are filled and there is no valid winner.
